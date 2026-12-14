@@ -55,3 +55,7 @@ document.addEventListener('DOMContentLoaded', function() {
     cube.style.transform = `rotateX(${-y * 360}deg) rotateY(${x * 360}deg)`;
   });
 });
+// typing
+// const special = document.getElementById('special')
+// special.textContent = "ocid"
+// special.style.content = "ocid"

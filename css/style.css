@@ -8,6 +8,12 @@
     box-sizing: border-box;
     font-family:'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
  }
+ body {
+  background-color: #071B2B;
+  background-attachment: fixed;
+  background-size:2000%;
+  background-image: radial-gradient(circle,#b9e4e8,#071b2b );
+ }
  .navbar {
     z-index: 100;
     width: 100%;
@@ -96,21 +102,26 @@ button {
     background-color: #071B2B;
     color: #B9E4E8;
 }
-
+main {
+  width: 100%;
+  min-height: 100vh; 
+  color: #EEEEEE;
+  display: flex;
+  flex-wrap: wrap; 
+}
 /* Home */
 .home {
   width: 100%;
-  min-height: 100vh; /* Gunakan min-height agar tidak terpotong di HP */
+  min-height: 100vh; 
   color: #EEEEEE;
-  background-color: #167D8D;
   display: flex;
-  flex-wrap: wrap; /* Mengizinkan elemen turun ke bawah jika layar sempit */
+  flex-wrap: wrap; 
 }
 
 .left-side, .right-side {
   width: 50%;
   min-height: 100vh;
-  padding: 40px 5%; /* Gunakan padding yang fleksibel, jangan 300px */
+  padding: 40px 5%;
   display: flex;
   flex-direction: column;
   justify-content: center;
@@ -118,22 +129,21 @@ button {
 
 .left-side {
   align-items: center;
-  background-color: #071B2B;
 }
 
 .right-side {
+  overflow: hidden;
     display: flex;
     justify-content: center;
     align-items: center;
     position: relative;
     perspective: 1000px;
-  background-color: #071B2B;
 }
 
 .intro {
   display: flex;
-  width: 100%; /* Fleksibel mengikuti wadah */
-  max-width: 800px; /* Batas maksimal lebar, bukan batas minimal */
+  width: 100%; 
+  max-width: 800px; 
   flex-direction: column;
   gap: 25px;
 }
@@ -145,7 +155,8 @@ button {
   justify-content: space-between;
   display: flex;
   margin-top: 10%;
-  max-width: 160px;
+  gap: 10px;
+  width: max-content;
   border-radius: 50px;
   background-color: #EEEEEE;
   padding: 5px 20px;
@@ -177,36 +188,76 @@ button {
   list-style: circle;
   padding: 0 20px;
   display: flex;
-  flex-wrap: wrap; /* Agar daftar job turun ke baris baru di layar kecil */
-  width: 100%; /* Hapus width: 700px */
+  flex-wrap: wrap; 
+  width: 100%; 
   color: #eee;
   justify-content: flex-start;
   gap: 15px 30px;
   font-size: clamp(0.9rem, 2vw, 1.2rem);
 }
-
 .special {
-display: flex;
-  -webkit-background-clip: text;
-  background-clip: text;
+  display: inline-block;
+  width: max-content;
+  font-size: clamp(3rem, 5vw, 5rem); 
+  position: relative;
   color: transparent;
-  background-image: linear-gradient(to right,#071B2B,#167d8d, #B9E4E8);
-  animation: special 20s linear infinite;
-  background-size: 1000%;
+  white-space: nowrap;
 }
-@keyframes special {
-    0% {
-        background-position: 0% 100%;
-    }
-    50% {
-        background-position: 100% 0%;
-    }
-    100% {
-        background-position: 0% 100%;
-    }
+
+.special::before {
+  content: "Software Architect.";
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 0;
+  height: 100%;
+  color: #167d8d;
+  -webkit-text-stroke: 0px;
+  border-right: 2px solid #167D8D;
+  overflow: hidden;
+  white-space: nowrap;
+  animation: typing 6s steps(18) infinite; 
 }
+/* Point plus section */
+
+.point-plus{
+  border-bottom: 2px solid #167d8d;
+  border-top: 2px solid #167d8d;
+  display: flex;
+  font-size: clamp(1rem, 2vw, 1.3rem);
+  min-width: 100%;
+  justify-content: space-around;
+  background-color: #071B2B;
+  color: #EEEEEE;
+}
+.item-point-plus {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 10px;
+  width: 33%;
+  border-right: 1px solid #167d8d;
+  padding: 2% 5%;
+}
+.item-point-plus h2 {
+  color: #167D8D;
+}
+.item-point-plus:last-child {
+  border:none;
+}
+@keyframes typing {
+  0%, 10%, 100% {
+    width: 0;
+  }
+  70%, 90% {
+    width: 100%; /* Ubah dari 120% ke 100% */
+  }
+}
+
 .btn-home {
   display: flex;
+  gap: 20px;
   flex-wrap: wrap;
 }
 
@@ -234,6 +285,38 @@ button:hover {
   background-color: #167D8D;
   color: #B9E4E8;
   width: 160px;
+}
+/* about */
+.about {
+  flex-wrap: wrap;
+  display: flex;
+}
+.about-left, .about-right {
+  padding: 40px 5%;
+  width: 50%;
+  height: 100vh;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  gap: 40px;
+}
+.title-contai{
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  justify-content: end;
+  width: 100%;
+
+}
+.title {
+  font-size: clamp(0.2rem, 2vw, 2rem);
+  width: max-content;
+  max-width: 50%;
+  color: #167D8D;
+}
+.about p {
+  font-size: clamp(0.7rem, 2vw, 1rem);
+
 }
 /* cube */
 .scene {
@@ -328,7 +411,7 @@ button:hover {
   } 
   .navbar-btn {
     display: none;
-    padding: 8px 20px; /* Perbesar sedikit tombol saat di menu HP agar mudah ditekan */
+    padding: 8px 20px;
   }
    .left-side, .right-side {
     width: 100%; 
