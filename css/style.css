@@ -288,17 +288,61 @@ button:hover {
 }
 /* about */
 .about {
+  align-items: center;
+  justify-content: center;
   flex-wrap: wrap;
   display: flex;
 }
 .about-left, .about-right {
   padding: 40px 5%;
   width: 50%;
-  height: 100vh;
+  height: 80vh;
   display: flex;
   flex-direction: column;
+  align-items: center;
   justify-content: center;
-  gap: 40px;
+  gap: 20px;
+}
+.slider-contai {
+  width: 100%;
+  max-width: 500px;
+  aspect-ratio: 4 / 5;
+  overflow: hidden;
+  border-radius: 30px;
+  box-shadow: 0 10px 20px rgba(0,0,0,0.5);
+  height: 100vh;
+  position: relative;
+}
+.slider-track {
+  display: flex;
+  width: 400%;
+  height: 100%;
+   animation: slideAuto 12s infinite;
+}
+
+.slider-container:hover .slider-track {
+  animation-play-state: paused;
+}
+
+.slider-track img {
+  width: 25%; 
+  height: 100%;
+  object-fit:cover;
+}
+
+@keyframes slideAuto {
+  0%, 25% {
+    transform: translateX(0%);
+  }
+  33%, 58% {
+    transform: translateX(-25%);
+  }
+  66%, 91% {
+    transform: translateX(-50%);
+  }
+  100% {
+    transform: translateX(-75%);
+  }
 }
 .title-contai{
   display: flex;
@@ -311,7 +355,7 @@ button:hover {
 .title {
   font-size: clamp(0.2rem, 2vw, 2rem);
   width: max-content;
-  max-width: 50%;
+  max-width: 1000px;
   color: #167D8D;
 }
 .about p {
