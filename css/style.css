@@ -3,6 +3,7 @@
  B9E4E8
  EEEEEE*/
  * {
+  scroll-behavior: smooth;
     margin: 0;
     padding: 0;
     box-sizing: border-box;
@@ -304,12 +305,13 @@ button:hover {
   gap: 20px;
 }
 .slider-contai {
+  border: 2px solid #167D8D;
+  box-shadow: 0 0 50px #167D8D;
   width: 100%;
   max-width: 500px;
   aspect-ratio: 4 / 5;
   overflow: hidden;
   border-radius: 30px;
-  box-shadow: 0 10px 20px rgba(0,0,0,0.5);
   height: 100vh;
   position: relative;
 }
@@ -317,7 +319,7 @@ button:hover {
   display: flex;
   width: 400%;
   height: 100%;
-   animation: slideAuto 12s infinite;
+   animation: slideAuto 8s infinite;
 }
 
 .slider-container:hover .slider-track {
@@ -361,6 +363,53 @@ button:hover {
 .about p {
   font-size: clamp(0.7rem, 2vw, 1rem);
 
+}
+.btn-about {
+  width: 100%;
+  margin-top: 20px;
+  justify-content: start;
+  display: flex;
+  gap: 10px;
+
+}
+.btn-about button {
+  background: transparent;
+  border: 1px solid #167D8D;
+  color: #167D8D;
+  width: max-content;
+  max-width: 500px;
+  outline: none;
+  font-size: clamp(0.5rem, 1.5vw, 1rem);
+  border-radius: 20px 0 0 20px;
+  padding: 15px 20px;
+  transition: all 0.2s ease;
+  cursor: pointer;
+
+}
+#btn-insta {
+   border-radius: 0 20px 20px 0;
+  background-color: #167D8D;
+  color: #B9E4E8;
+
+}
+/* My skilss section */
+.my-skills {
+  display: flex;
+  flex-direction: column;
+  height: 100vh;
+  width: 100%;
+}
+.main-object {
+  height: 75%;
+  width: 100%;
+}
+.blanket-skills {
+  height: 25%;
+  width: 100%;
+  border-top: 2px solid #167d8d;
+  display: flex;
+  padding: 1.5% 40px;
+  background-color: #071B2B;
 }
 /* cube */
 .scene {
