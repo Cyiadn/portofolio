@@ -393,23 +393,67 @@ button:hover {
 
 }
 /* My skilss section */
-.my-skills {
+.my-skills{
+  padding: 40px 5%;
   display: flex;
+  justify-content: center;
   flex-direction: column;
-  height: 100vh;
-  width: 100%;
+  gap: 20px;
+  justify-content: center;
 }
-.main-object {
-  height: 75%;
-  width: 100%;
-}
-.blanket-skills {
-  height: 25%;
-  width: 100%;
-  border-top: 2px solid #167d8d;
+.my-skills-contai {
+    justify-content: center;
+    align-items: center;
   display: flex;
-  padding: 1.5% 40px;
-  background-color: #071B2B;
+  width: 100%;
+  height: 100%;
+  gap: 60px;
+  flex-wrap: wrap;
+}
+.hard-skills, .soft-skills {
+  padding: 20px 2.5%;
+  border-radius: 30px;
+  background: transparent;
+  min-width: 45%;
+  height: 80vh;
+    background-color: #071b2b;
+  border: 2px solid #167d8d;
+  opacity: 0.1;
+  position: relative;
+  transform: scale(95%);
+  transition: all 0.2s ease
+}
+.hard-skills:hover, .soft-skills:hover {
+  opacity: 1;
+  box-shadow: 0 0 10px #167d8d;
+  transform: scale(100%);
+}
+.card-skills-contai {
+  display: flex;
+  justify-content: start;
+  gap:20px 6px;
+  width: 100%;
+  max-width: 530px;
+  flex-wrap: wrap;
+  height: max-content;
+}
+.card-skills .ball {
+   border-radius: 50%;
+  width: 10px;
+  height: 10px;
+  background-color: #167D8D;
+}
+.card-skills {
+  box-shadow: 0 0 10px #167d8d;
+  color: #167D8D;
+  align-items: center;
+  justify-content: center;
+  display: flex;
+  gap: 10px;
+  width: max-content;
+  border-radius: 50px;
+  background-color: #EEEEEE;
+  padding: 5px 20px;
 }
 /* cube */
 .scene {
@@ -421,7 +465,7 @@ button:hover {
 
 }
 .cube {
-        position: absolute;
+    position: absolute;
     width: 100%;
     height: 100%;
     transform-style:preserve-3d;

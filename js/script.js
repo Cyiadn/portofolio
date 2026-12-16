@@ -1,6 +1,5 @@
 const hamburger = document.getElementById('hamburger-btn');
 const navbar = document.getElementById('navbar-links')
-
 hamburger.addEventListener('click', function() {
    if (hamburger.textContent == '☰') {
      navbar.style.display = "flex";
