@@ -252,7 +252,7 @@ main {
     width: 0;
   }
   70%, 90% {
-    width: 100%; /* Ubah dari 120% ke 100% */
+    width: 100%; 
   }
 }
 
@@ -396,29 +396,28 @@ button:hover {
 .my-skills{
   padding: 40px 5%;
   display: flex;
-  justify-content: center;
-  flex-direction: column;
+  justify-content: space-between;
   gap: 20px;
-  justify-content: center;
 }
 .my-skills-contai {
     justify-content: center;
     align-items: center;
   display: flex;
-  width: 100%;
+  width: 50%;
   height: 100%;
-  gap: 60px;
+  gap: 20px;
   flex-wrap: wrap;
 }
 .hard-skills, .soft-skills {
   padding: 20px 2.5%;
   border-radius: 30px;
   background: transparent;
-  min-width: 45%;
-  height: 80vh;
+  min-width: 65%;
+  min-height: 38vh;
+  max-height: max-content;
     background-color: #071b2b;
   border: 2px solid #167d8d;
-  opacity: 0.1;
+  opacity: 0.7;
   position: relative;
   transform: scale(95%);
   transition: all 0.2s ease
@@ -431,7 +430,7 @@ button:hover {
 .card-skills-contai {
   display: flex;
   justify-content: start;
-  gap:20px 6px;
+  gap:10px 6px;
   width: 100%;
   max-width: 530px;
   flex-wrap: wrap;
@@ -449,11 +448,152 @@ button:hover {
   align-items: center;
   justify-content: center;
   display: flex;
+  font-size: 0.8rem;
   gap: 10px;
   width: max-content;
   border-radius: 50px;
   background-color: #EEEEEE;
   padding: 5px 20px;
+}
+.skills-image {
+  background:transparent;
+  padding: 40px 0;
+  border-top: 2px solid #167D8D;
+  border-bottom: 2px solid #167D8D;
+
+}
+.education {
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
+.education-contai {
+  display: flex;
+  flex-direction: column;
+  gap: 50px;
+  align-items: start;
+  text-align: center;
+}
+.education-card .school {
+  width: 90px;
+  background-image: url(../assets/Image/alhusna.png);
+  background-size: contain;
+  height: 90px;
+}
+#school2 {
+  background-image: url(../assets/Image/wikrama.png.png);
+}
+.education-card {
+  align-items: center;
+  gap: 10px;
+  display: flex;
+  width: max-content;
+  height: max-content;
+  border-radius: 10px;
+  padding: 10px 20px;
+  border-left: 2px solid #167D8D;
+}
+/* Portofolio section */
+.portofolio {
+  gap: 10px;
+  display: flex;
+  padding: 40px 5%;
+  width: 100%;
+  height: 100vh;
+}
+.header-porto {
+  align-items: center;
+  width: 100%;
+  height: max-content;
+  display: flex;
+  justify-content: space-between;
+}
+.portofolio .title-contai {
+  width: max-content;
+  height: 20%;
+}
+.btn-portofolio {
+  min-width: max-content;
+  height: 50px;
+  display: flex;
+  background:transparent ;
+  border: 2px solid #167D8D;
+  border-radius: 30px;
+  gap: 2px;
+}
+.btn-portofolio button {
+  border: none;
+  opacity: 0.2;
+  border-radius: 20px 0 0 20px;
+  background-color: #167D8D;
+  color: #B9E4E8;
+  min-width: max-content;
+  padding: 10px 30px;
+  
+}
+#btn-certif{
+  border-radius: 0 20px 20px 0;
+}
+.portofolio-contai {
+  height: 75%;
+  width: 100%;
+  display: grid;
+  gap: 10px;
+  padding: 10px;
+  grid-template-columns: repeat(4, 340px);
+  grid-template-rows: 280px 280px 280px;
+}
+.porto-card {
+  border: 2px solid #167D8D;
+  padding: 10px 15px;
+  border-radius: 25px;
+  background: transparent;
+  color: #071B2B;
+  transition: all 0.2s ease;
+}
+.porto-title {
+  color: #167D8D;
+}
+.porto-text {
+  color: #eee;
+}
+.porto-img {
+  border-radius: 20px;
+  position: relative;
+  width: 100%;
+  height: 75%;
+}
+.porto-img2 {
+  position: absolute;
+  width: 100%;
+  height: 100%;
+  background-size: cover;
+}
+.porto-img2 img {
+  width: 100%;
+  border-radius: 25px;
+  height: 100%;
+}
+.tools {
+  margin-top: 5px;
+  display: flex;
+  gap: 10px;
+  font-size: 0.9rem;
+}
+.tools-item {
+  background: transparent;
+  border: 1px solid #167D8D;
+  color: #eee;
+  padding: 1px 10px;
+  border-radius: 20px;
+
+}
+.porto-card:hover {
+  box-shadow: 0 0 10px #167d8d;
+  transform: scale(98%);
+}
+.porto-img2:hover {
+  cursor: pointer;
 }
 /* cube */
 .scene {
