@@ -54,3 +54,24 @@ document.addEventListener('DOMContentLoaded', function() {
     cube.style.transform = `rotateX(${-y * 360}deg) rotateY(${x * 360}deg)`;
   });
 });
+
+const btnProject = document.getElementById('btn-project');
+const btnCertif = document.getElementById('btn-certif');
+const projectList = document.getElementById('project-list');
+const certifList = document.getElementById('certif-list');
+
+btnProject.addEventListener('click', () => {
+  projectList.classList.remove('hidden');
+  certifList.classList.add('hidden');
+
+  btnProject.classList.add('active');
+  btnCertif.classList.remove('active');
+});
+
+btnCertif.addEventListener('click', () => {
+  certifList.classList.remove('hidden');
+  projectList.classList.add('hidden');
+
+  btnCertif.classList.add('active');
+  btnProject.classList.remove('active');
+});
