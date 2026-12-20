@@ -6,6 +6,7 @@
     <title>Document</title>
     <link rel="stylesheet" href="css/style.css">
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.3.1/css/all.css">
+     <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
 </head>
 <body>
     <header>
@@ -25,7 +26,7 @@
         </nav>
     </header>
     <main class="home" id="home">
-        <div class="left-side">
+        <div class="left-side" data-aos="fade-right" data-aos-duration="2000">
                 <div class="intro">
                     <div class="say-hi">
                         <div class="say-hi-ball"></div>
@@ -43,11 +44,13 @@
                         </ul>
                     </div>
                     <div class="text-home">
-                        <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Accusantium eos omnis quis at sit, doloremque nesciunt, adipisci minus, quasi distinctio amet. Animi illum obcaecati a, fugiat debitis eum. Iusto, nulla?</p>
+                        <p>Welcome to my digital exploration space. I believe that the best work stems from deep curiosity, the courage to experiment, and engaging discussions. Driven by a passion for innovation and visual detail, I enjoy crafting web experiences that not only function seamlessly but also possess a unique character. Let’s exchange ideas and build something impactful together!</p>
                     </div>
                     <div class="btn-home">
-                        <button class="my-work">My work</button>
-                        <button id="btn-contact">contact</button>
+                      <a href="#portofolio">  <button class="my-work">My work</button></a>
+                      <a href="#contact">
+                        <button id="btn-contact">Contact</button>
+                      </a>
                     </div>
                </div>
         </div>
@@ -67,10 +70,10 @@
     <section class="point-plus">
         <div class="item-point-plus"><span><h5>Competiiton </h5></span><i><h2>15+</h2></i><span><h5>Medals</h5></span></div>
         <div class="item-point-plus"><span><h5>Religion </h5></span><i><h2>Islam</h2></i><span><h5>From born</h5></span></div>
-        <div class="item-point-plus"><span><h5>Ex </h5></span><i><h2>0</h2></i><span><h5>Alhamdulilah</h5></span></div>
+        <div class="item-point-plus"><span><h5>Born in the year</h5></span><i><h2>2010</h2></i><span><h5>still younggg</h5></span></div>
     </section>
     <main class="about" id="about">
-        <div class="about-left">
+        <div class="about-left" data-aos="fade-left" data-aos-duration="2000" style="overflow: hidden;">
            <section class="slider-contai">
             <div class="slider-track">
                 <img src="assets/Image/me1.png" alt="gambar 1">
@@ -80,23 +83,24 @@
             </div>
            </section>
         </div>
-        <div class="about-right">
+        <div class="about-right" >
             <section class="title-contai">
                 <div class="say-hi">
                         <div class="say-hi-ball"></div>
                         <h5>About me</h5>
                     </div>
-           <div class="title"> <i><h1>Ocid ganteng</h1></i></div>
+           <div class="title"> <i><h1>Adnyana Rasyid</h1></i></div>
             <p>A little story of me</p>
             </section>
-            <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Laudantium, adipisci dicta ullam unde consectetur possimus laborum neque dolores quidem dolor, illum architecto. Laudantium sit quasi amet modi rerum quia fugit? Lorem, ipsum dolor sit amet consectetur adipisicing elit. Totam debitis dicta saepe error ipsum voluptatum vero quisquam vel omnis explicabo, exercitationem repellendus ullam expedita quasi suscipit, voluptate quae veniam tempora.</p>
+            <p>gaktau mau isi apaa.Lorem ipsum dolor sit amet consectetur adipisicing elit. Laudantium, adipisci dicta ullam unde consectetur possimus laborum neque dolores quidem dolor, illum architecto. Laudantium sit quasi amet modi rerum quia fugit? Lorem, ipsum dolor sit amet consectetur adipisicing elit. Totam debitis dicta saepe error ipsum voluptatum vero quisquam vel omnis explicabo, exercitationem repellendus ullam expedita quasi suscipit, voluptate quae veniam tempora.</p>
             <div class="btn-about">
-                <a href=""><button>More information</button></a>
-                <a href=""><button id="btn-insta">My insta</button></a>
+                <a href="#portofolio"><button>My work</button></a>
+                <a href="https:/instagram.com"><button id="btn-insta">My insta</button></a>
             </div>
         </div>
     </main>
-    <main class="my-skills" id="my-skills">
+    <main class="my-skills" id="my-skills"data-aos="fade-up"
+     data-aos-anchor-placement="top-bottom">
         <div class="education">
            <div class="title"> <i><h1>Education</h1></i></div>
            <hr>
@@ -106,29 +110,30 @@
                 <div class="school"></div>
                 <div class="text">
                     <h3>SDIT Al Husna</h3>
-                    <p>oiuygfvjklfdcv</p>
+                    <p>2017 - 2023</p>
                 </div>
             </div>
             <div class="education-card">
                 <div class="school"></div>
                 <div class="text">
                     <h3>SMPIT Al Husna</h3>
-                    <p>oiuygfvjklfdcv</p>
+                    <p>2023 - 2026</p>
                 </div>
             </div>
             <div class="education-card">
                 <div class="school" id="school2"></div>
                 <div class="text">
                     <h3>SMK Wikrama Bogor</h3>
-                    <p>oiuygfvjklfdcv</p>
+                    <p>2026 - </p>
                 </div>
             </div>
            </section>
         </div>
-       <div class="my-skills-contai">
+       <div class="my-skills-contai" data-aos="fade-up"
+     data-aos-anchor-placement="top-bottom" data-aos-duration="2000">
           <div class="hard-skills">
                 <div class="title"> <i><h1>Hard skills</h1></i></div>
-                <p>Iot, hacking, and web development</p>
+                <p>IoT, Hacking, and Web Development.</p>
                 <br>
                 <hr>
                 <br>
@@ -201,7 +206,7 @@
                     </div>
                     <div class="card-skills">
                         <div class="ball"></div>
-                        <h5>Berifkir Krisis</h5>
+                        <h5>Critical thinking</h5>
                     </div>
                     <div class="card-skills">
                         <div class="ball"></div>
@@ -217,7 +222,7 @@
                     </div>
                     <div class="card-skills">
                         <div class="ball"></div>
-                        <h5>Mesin ide</h5>
+                        <h5>explore</h5>
                     </div>
                     <div class="card-skills">
                         <div class="ball"></div>
@@ -225,21 +230,21 @@
                     </div>
                     <div class="card-skills">
                         <div class="ball"></div>
-                        <h5>Humoris</h5>
+                        <h5>kind 😍</h5>
                     </div>
                     <div class="card-skills">
                         <div class="ball"></div>
-                        <h5>Debatter</h5>
+                        <h5>Planner</h5>
                     </div>
                 </div>
         </div>
        </div>
        </div>
     </main>
-    <main class="portofolio" id="portofolio">
+    <main class="portofolio" id="portofolio" data-aos="zoom-in-up" data-aos-duration="">
         <section class="portfolio-section">
             <div class="header-porto">
-           <div class="title"> <i><h1>Ocid ganteng</h1></i></div>
+           <div class="title"> <i><h1>My Work</h1></i></div>
                  <div class="tab-buttons">
     <button id="btn-project" class="tab-btn active">Project</button>
     <button id="btn-certif" class="tab-btn">Certificate</button>
@@ -327,15 +332,20 @@
                 <h5>Form</h5>
             </div>
 
-            <form action="#">
-                <input type="email" id="email" placeholder="Masukan email anda" required>
-                <textarea id="messege" placeholder="Pesan yang ingin anda sampaikan" required></textarea>
+            <form  action="https://formspree.io/f/mgaynvdd" method="POST">
+                <label for="email">Email :</label>
+                <input type="email" id="email" placeholder="Masukan email anda" name="email" required>
+                <label for="messege">Pesan :</label>
+                <textarea name="message" id="messege" placeholder="Pesan yang ingin anda sampaikan" required></textarea>
                 <input type="submit" value="Kirim" id="submit">
             </form>
         </div>
     </section>
 </main>
-
-    <script src="js/script.js"></script>
+<script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+<script>
+  AOS.init();
+</script>
+    <script src="js/script.js"src></script>
 </body>
 </html>
